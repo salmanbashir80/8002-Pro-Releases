@@ -1,5 +1,22 @@
 [
   {
+    "tag_name": "v2.8.139-beta.189",
+    "draft": false,
+    "prerelease": true,
+    "name": "8002 CleanUp Pro v2.8.139 (Build 189)",
+    "body": "## 8002 CleanUp Pro v2.8.139 (Build 189) - Universal Android Restricted Permission Unlocker\n\n### What's New in this Release:\n1. **In-App 3-Step Restricted Permission Unlocker (`RestrictedSettingsGuide`)**:\n   - Added a built-in, high-contrast 3-step setup card directly inside **WhatsApp Recover (WMA)**, **Permission Center**, **App Killer**, and **App Locker** for all Android 13–16 devices (OnePlus/ColorOS, Samsung One UI, Xiaomi HyperOS, Vivo, Oppo, Pixel).\n   - **Step 1**: Jumps directly inside **8002's Notification Access detail toggle** (`ACTION_NOTIFICATION_LISTENER_DETAIL_SETTINGS`) without scrolling through app lists.\n   - **Step 2**: Opens **8002 App Info** (`ACTION_APPLICATION_DETAILS_SETTINGS`) in 1 tap with exact brand-specific instructions (`⋮ → Allow restricted settings` on OnePlus/Samsung/Pixel, bottom button on Xiaomi/Redmi).\n   - **Step 3**: Returns directly to the unlocked toggle — unlocking Step 2 once permanently unlocks **WhatsApp WMA**, **App Killer**, and **App Locker** together.\n2. **WhatsApp Recover (WMA) Opens Directly on Chats**:\n   - WMA now opens directly on the **Chats** tab so captured incoming WhatsApp / WhatsApp Business notifications and recovered deleted messages are immediately visible.\n3. **Clearer Permission Labels**:\n   - Replaced misleading \"Admin Level\" wording in App Killer so users never have to search in Android's Device Admin menu.\n",
+    "published_at": "2026-12-02T04:49:48Z",
+    "assets": [
+      {
+        "name": "8002CleanUp-Pro-v2.8.139-beta.189.apk",
+        "state": "uploaded",
+        "size": 63543825,
+        "digest": "sha256:8f4ea3ad0bae52c2a5b972c5682d6bdff38115212d648fbcccee7ace8bbee00b",
+        "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.139-beta.189/8002CleanUp-Pro-v2.8.139-beta.189.apk"
+      }
+    ]
+  },
+  {
     "tag_name": "v2.8.138-beta.188",
     "draft": false,
     "prerelease": true,
@@ -573,30 +590,6 @@
         "size": 63424608,
         "digest": "sha256:c45b3003528547814becea42238735e2637f4e4e8419bc4f3a12ab75cb9d08a4",
         "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.110-beta.160/8002CleanUp-Pro-v2.8.110-beta.160.apk"
-      }
-    ]
-  },
-  {
-    "tag_name": "v2.8.108-beta.158",
-    "draft": false,
-    "prerelease": false,
-    "name": "8002 CleanUp Pro v2.8.108 (Build 158)",
-    "body": "# 8002 CleanUp Pro v2.8.108 (Build 158) Release Notes\n\n### 💬 WhatsApp Message Archive (WMA) & Chat Experience\n- **WMA Notification Capture**: Enhanced SQLite notification interception preserving incoming message previews, deleted text detection, and contact attribution.\n- **In-App WMA Chat Interface**: Streamlined chat viewer with direct message replies, media viewing, and fast WhatsApp launching.\n- **Deleted Messages & Status Saver**: Instant status saving for photos and videos with high-resolution preview and local storage archiving.\n\n### 📁 File Manager Pro & Real Storage Wiring\n- **Home-Style Depth**: Refined visual depth and card elevation matching the Aurora Dark aesthetic.\n- **Google Files Material You**: 2-column rounded category pills (`Downloads`, `Images`, `Videos`, `Audio`, `Documents`, `Apps`) with dynamic storage metrics.\n- **Storage Navigation**: Direct internal storage exploration at `/storage/emulated/0` with multi-select, zip, search, and notepad integration.\n\n### ⚙️ Settings & Tools Search Refinements\n- **Compact Settings**: Redesigned settings view eliminating clutter and optimizing vertical viewport usage.\n- **Tool Search**: Fast tool search with pinned instant results across all 100 catalog utilities.\n",
-    "published_at": "2026-11-12T14:09:55Z",
-    "assets": [
-      {
-        "name": "8002CleanUp-Pro-v2.8.108-beta.158.apk",
-        "state": "uploaded",
-        "size": 63409779,
-        "digest": "sha256:d7388f3ca376f5427f9660a54f4ca0c7eb828e3c26bc12cce2a4b4472570cd4c",
-        "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.108-beta.158/8002CleanUp-Pro-v2.8.108-beta.158.apk"
-      },
-      {
-        "name": "8002CleanUp-Pro.apk",
-        "state": "uploaded",
-        "size": 63409779,
-        "digest": "sha256:d7388f3ca376f5427f9660a54f4ca0c7eb828e3c26bc12cce2a4b4472570cd4c",
-        "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.108-beta.158/8002CleanUp-Pro.apk"
       }
     ]
   }
