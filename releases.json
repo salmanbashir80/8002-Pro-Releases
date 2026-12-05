@@ -1,5 +1,22 @@
 [
   {
+    "tag_name": "v2.8.145-beta.195",
+    "draft": false,
+    "prerelease": true,
+    "name": "8002 CleanUp Pro v2.8.145 (Build 195)",
+    "body": "## What is New in v2.8.145 (Build 195)\n- **File Manager Scroll Fix**: Replaced nested `overflow-x: hidden` scroll traps (`body`, `.app-main`, `.gf-container`, `.fmp-container`) with `overflow-x: clip` and removed blocking `overscroll-behavior-y: contain` and `.app-screen-stage` permanent `will-change: transform` so File Manager Pro (Landing, Categories, and Internal Storage) scrolls fluidly with the floating Clean button anchored cleanly to the viewport.\n- **Home Drag Auto-Scroll**: Updated `useHomeToolDrag` scroller resolution to follow window or container scroll owners seamlessly.",
+    "published_at": "2026-12-05T19:37:57Z",
+    "assets": [
+      {
+        "name": "8002CleanUp-Pro.apk",
+        "state": "uploaded",
+        "size": 63566741,
+        "digest": "sha256:c5d59082d5839c967eb74e602e0f9ed3643706aab65f142a483c3cd122d358f4",
+        "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.145-beta.195/8002CleanUp-Pro.apk"
+      }
+    ]
+  },
+  {
     "tag_name": "v2.8.144-beta.194",
     "draft": false,
     "prerelease": true,
@@ -573,23 +590,6 @@
         "size": 63479702,
         "digest": "sha256:e53d7a469bb4c4c4e7075cd464766da3fd4f1a13da80a0be4b174de9b14cdb48",
         "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.116-beta.166/8002CleanUp-Pro.apk"
-      }
-    ]
-  },
-  {
-    "tag_name": "v2.8.115-beta.165",
-    "draft": false,
-    "prerelease": false,
-    "name": "8002 CleanUp Pro v2.8.115 (Build 165) - Public Beta",
-    "body": "## 8002 CleanUp Pro v2.8.115 (Build 165) - Public Beta\n\nDuck.ai Anonymous AI Chat integration, Header Live Weather & Date widget, clean header branding layout, and dynamic Shield Protection button.\n\n### What's New:\n\n1. **Duck.ai Anonymous AI Chat**:\n   • Replaced the Live Weather card in the Home screen dual status row with **Duck.ai**.\n   • Direct 1-tap launcher to `https://duck.ai/?origin=funnel_home_website` in private browser or external browser.\n   • Features custom Duck mascot icon with AI chat sparkle badge.\n\n2. **Header Live Weather & Date Widget**:\n   • Relocated live weather to the top header alongside `8002 WORKSPACE` and the live calendar date (e.g., `18° Clear · Sun, 15 Nov`).\n   • 1-tap on the header weather widget opens Weather Pro.\n\n3. **Streamlined Header Branding**:\n   • Removed the cyan square grid icon to give `8002 WORKSPACE` a sleek, left-aligned layout.\n   • Frees up space in the top header for weather and protection indicators.\n\n4. **Dynamic Shield Protection Status Button**:\n   • Replaced the Settings gear in the top right header with a live Shield status button.\n   • **Green (`#10b981`)** with glowing status dot when Shield / VPN protection is active.\n   • **Red (`#ef4444`)** with alert status dot when disconnected.\n   • 1-tap navigates directly to the Shield security screen.\n\n### Integrity & Verification:\n\n• Package: `com.salmanbashir.cleanup8002`\n• Version: `2.8.115` (Build `165`)\n• Commit: `c53a0d3`\n• APK SHA-256: `906d5c1892d8118f69d8023b779e80356bc003e92e3c7c576f8421b0a79248f5`\n• AAB SHA-256: `baf4f526339c480930bfffc153eee1ce64e6018bc83f35c20477e9e5374842a1`\n• Signing Certificate SHA-256: `92cbdb92ec298f841523d065fb0008d455fc823a1f72054602af47d15c740706`\n\nUpgrade over 2.8.114 preserves all local app data and settings.\n",
-    "published_at": "2026-11-14T22:22:53Z",
-    "assets": [
-      {
-        "name": "8002CleanUp-Pro.apk",
-        "state": "uploaded",
-        "size": 63478547,
-        "digest": "sha256:906d5c1892d8118f69d8023b779e80356bc003e92e3c7c576f8421b0a79248f5",
-        "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.115-beta.165/8002CleanUp-Pro.apk"
       }
     ]
   }
