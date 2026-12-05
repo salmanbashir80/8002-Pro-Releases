@@ -1,5 +1,22 @@
 [
   {
+    "tag_name": "v2.8.144-beta.194",
+    "draft": false,
+    "prerelease": true,
+    "name": "8002 CleanUp Pro v2.8.144 (Build 194)",
+    "body": "## What's New in v2.8.144 (Build 194)\n- **Home Page Long-Press Drag-to-Reorder**: Long-pressing any tool icon on the Home Quick tools grid now immediately activates smooth drag-and-drop so you can move apps up, down, left, or right across any row (and scroll automatically near edges) without Android's context menu or options popup interrupting you.\n- **Exact Slot Placement**: Dragging forward/downward or into adjacent slots places the tile cleanly in the target slot and persists automatically in Custom order.\n- **Quick Actions Modal & Light Theme Polish**: Fixed the overlap between the Quick Tool badge and the close () button inside the options sheet, plus improved Light Theme WCAG contrast.",
+    "published_at": "2026-12-05T19:32:48Z",
+    "assets": [
+      {
+        "name": "8002CleanUp-Pro.apk",
+        "state": "uploaded",
+        "size": 63566669,
+        "digest": "sha256:4b1d4d54448b9198374fb77d0b21e765e565dcaa7647b5d346b0b9a08838bc5e",
+        "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.144-beta.194/8002CleanUp-Pro.apk"
+      }
+    ]
+  },
+  {
     "tag_name": "v2.8.143-beta.193",
     "draft": false,
     "prerelease": true,
@@ -573,23 +590,6 @@
         "size": 63478547,
         "digest": "sha256:906d5c1892d8118f69d8023b779e80356bc003e92e3c7c576f8421b0a79248f5",
         "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.115-beta.165/8002CleanUp-Pro.apk"
-      }
-    ]
-  },
-  {
-    "tag_name": "v2.8.114-beta.164",
-    "draft": false,
-    "prerelease": false,
-    "name": "8002 CleanUp Pro v2.8.114 (Build 164) - Public Beta",
-    "body": "## 8002 CleanUp Pro v2.8.114 (Build 164) - Public Beta\n\nDirect Google Gemini App integration, In-App Gemini Vision Forensics scan, and beautifully redesigned & organized Forensics Studio.\n\n### What's New:\n\n1. **Direct Google Gemini App Integration**:\n   • 1-Tap \"Open in Google Gemini App\" button (`com.google.android.apps.bard`).\n   • Automatically attaches the image with a prefilled SynthID / AI provenance verification prompt.\n   • Seamless fallback to system chooser and Gemini web (`gemini.google.com`).\n\n2. **In-App Gemini AI Forensics Scanner**:\n   • On-device / In-App AI forensic scan powered by Google Gemini Vision.\n   • Inspects synthetic diffusion noise, generative smoothing, unnatural textures, and SynthID watermark characteristics right inside the app.\n   • Outputs instant verdict badges (`AI GENERATED`, `AUTHENTIC PHOTO`, `DIGITAL SCREENSHOT`), visual markers, and confidence levels.\n\n3. **Redesigned & Organized Forensics Studio**:\n   • Segmented 3-tab layout:\n     - **📋 Overview**: Accurate Origin banner (Device Screenshot vs Messaging Media vs Camera Optics vs AI Generation), 4-Box Key Metrics Grid (Resolution, File Size, Date, Folder), and Geolocation map card.\n     - **✨ Gemini & SynthID**: Dedicated Gemini App launcher, in-app scanner, and official DeepMind SynthID resources.\n     - **🔍 Technical EXIF**: Optical camera specs (Aperture, Shutter, ISO, Focal Length) plus searchable/filterable raw EXIF attributes.\n   • Fixed confusing misclassifications: screenshots and chat media are never falsely labelled as \"Phone Camera Capture\".\n\n### Integrity & Verification:\n\n• Package: `com.salmanbashir.cleanup8002`\n• Version: `2.8.114` (Build `164`)\n• Commit: `600a659`\n• APK SHA-256: `354cee1cbc4744b40a1b0fb7e9f8493d59c22e5a8760f3fc699613462e50de20`\n• AAB SHA-256: `725c6fa8246f7caccd38ce58aadfcb68a934344bd4951284bf47f3e93db72031`\n• Signing Certificate SHA-256: `92cbdb92ec298f841523d065fb0008d455fc823a1f72054602af47d15c740706`\n\nUpgrade over 2.8.113 preserves all local app data and settings.\n",
-    "published_at": "2026-11-14T22:05:45Z",
-    "assets": [
-      {
-        "name": "8002CleanUp-Pro.apk",
-        "state": "uploaded",
-        "size": 63476674,
-        "digest": "sha256:354cee1cbc4744b40a1b0fb7e9f8493d59c22e5a8760f3fc699613462e50de20",
-        "browser_download_url": "https://github.com/salmanbashir80/8002-Pro-Releases/releases/download/v2.8.114-beta.164/8002CleanUp-Pro.apk"
       }
     ]
   }
